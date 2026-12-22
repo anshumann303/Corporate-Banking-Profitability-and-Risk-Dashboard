@@ -50,15 +50,15 @@ A 2025 teaching dataset with monthly records on loans, income, expenses, provisi
 ## Dashboard Structure and Demo
 **Page 1, Profitability:** headline KPIs with benchmarks, margin gauges, monthly trends, profitability bridge, exposure summaries and Smart Insights.
 
-![Profitability](images/profitability.png)
+![Profitability](https://github.com/anshumann303/Corporate-Banking-Profitability-and-Risk-Dashboard/blob/main/Snapshots%20of%20Dashboard/profitability.png)
 
 **Page 2, Facility Detail:** loan book, income, profit, provisions, risk grade, DPD, overdue principal and limit for each facility.
 
-![Facility Detail](images/facility_details.png)
+![Facility Detail](https://github.com/anshumann303/Corporate-Banking-Profitability-and-Risk-Dashboard/blob/main/Snapshots%20of%20Dashboard/facility_details.png)
 
 **Page 3, Client Summary:** profitability and risk by industry and client.
 
-![Client Summary](images/client_summary.png)
+![Client Summary](https://github.com/anshumann303/Corporate-Banking-Profitability-and-Risk-Dashboard/blob/main/Snapshots%20of%20Dashboard/client_summary.png)
 
 ## How to Reproduce This Project
 1. Download this repository.
